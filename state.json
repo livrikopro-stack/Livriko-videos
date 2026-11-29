@@ -89,15 +89,17 @@
       "qr": "https://livriko.com/reseaux, correction H, vérifié par cv2.QRCodeDetector sur des images de la vidéo à 18,1 / 21 / 24 / 27,9 s ; QR fixe de 18,0 à 28,0 s",
       "faits_source": "page vendeur lue dans le dépôt du site (src/components/SellLanding.astro, src/lib/plans.ts, migrations/0025_codes_cadeaux.sql) : la lecture de livriko.com/reseaux par WebFetch a été refusée (permission non accordée à temps)",
       "publications": {
-        "tiktok_metricool": "446923335 programmé 30/11 00:05",
-        "buffer_instagram": "6b0cad00f3fb62025674a847 30/11 00:05",
-        "buffer_x": "6b0cad017409e3e862bc3b25 30/11 00:05",
-        "buffer_pinterest": "6b0cad0129c771e720e5330f 30/11 00:05",
-        "facebook_kreatoai": "c6a5c31d-b418-4e11-8a2a-449be8ea47b4 30/11 00:05",
-        "postsyncer_youtube_threads": "196470 30/11 00:05"
+        "tiktok_metricool": "446923335 publié 30/11 00:05 https://www.tiktok.com/@livrikopro/video/7713733525672987906",
+        "buffer_instagram": "6b0cad00f3fb62025674a847 publié 30/11 00:06",
+        "buffer_x": "6b0cad017409e3e862bc3b25 publié 30/11 00:05",
+        "buffer_pinterest": "6b0cad0129c771e720e5330f ÉCHEC (2 essais) : « this site doesn't allow pins to be saved » alors que le texte ne contient ni lien ni livriko.com (cause probable : domaine livriko.com bloqué par Pinterest, lien du profil ou QR code dans la vidéo)",
+        "facebook_kreatoai": "c6a5c31d-b418-4e11-8a2a-449be8ea47b4 publié 30/11 00:05 https://www.facebook.com/1477717012081548/videos/2429430531222344",
+        "postsyncer_youtube_threads": "196470 publié 30/11 00:05 https://youtube.com/watch?v=th-R0dqNh5Y et https://www.threads.com/@livriko/post/DgV9_-boNa2"
       },
       "note": "publications HORS rythme normal (ordre de Ben : tout de suite partout) ; elles comptent dans les quotas du mois. Les champs derniere_publication_* des rythmes normaux ne sont pas modifiés."
     }
   ],
-  "controle_connexions_2026-11-29_23h50": "Buffer : aucune nouvelle erreur (seule l'épingle Pinterest du 24/11, déjà connue) ; PostSyncer YouTube et Threads OK ; Kreatoai Facebook relié ; Metricool OK."
+  "controle_connexions_2026-11-29_23h50": "Buffer : aucune nouvelle erreur (seule l'épingle Pinterest du 24/11, déjà connue) ; PostSyncer YouTube et Threads OK ; Kreatoai Facebook relié ; Metricool OK.",
+  "publications_en_attente_reconnexion": [],
+  "note_pinterest": "30/11 : Pinterest refuse aussi une épingle SANS lien (vidéo 06) : le blocage vient du domaine livriko.com côté Pinterest, pas du texte. Ne pas relancer en boucle ; à voir avec Ben."
 }
