@@ -1,5 +1,7 @@
 # Consignes de la tâche automatique LIVRIKO (version du 27/11/2026)
 
+LANGUE (consigne de l'utilisateur le 30/11/2026) : TOUT s'écrit TOUJOURS en français, sans exception : le message final de chaque passage (réponse dans la session, SendUserMessage), les notifications, le journal, state.json et les messages de commit. Jamais d'anglais, même pour une vidéo dans une autre langue (seules la vidéo et la légende de l'opération « 7 jours, 7 langues » sont dans la langue du jour).
+
 Ce fichier contient les consignes complètes de chaque passage. Les passages sont programmés à l'avance par l'utilisateur jusqu'au 30/12/2026 (voir PASSAGES PROGRAMMÉS en fin de fichier).
 
 Tâche automatique, sans utilisateur présent : ne pose aucune question, décide et écris tout en français. Il y a 4 RYTHMES SÉPARÉS, un par quota gratuit :
