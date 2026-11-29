@@ -18,7 +18,7 @@
   - Jamais une publication de plus que ces quotas.
 - Passages programmés (Europe/Paris, toutes les 37 h 12 min) : 29/11 12:20, 01/12 01:32, 02/12 14:44, 04/12 03:56, 05/12 17:08, 07/12 06:20, 08/12 19:32, 10/12 08:44, 11/12 21:56, 13/12 11:08, 15/12 00:20, 16/12 13:32, 18/12 02:44, 19/12 15:56, 21/12 05:08, 22/12 18:20, 24/12 07:32, 25/12 20:44, 27/12 09:56, 28/12 23:08, 30/12 12:20 (dernier : il faudra programmer janvier).
 - Pinterest (30/11) : si Buffer renvoie « this site doesn't allow pins », relancer la MÊME épingle (edit_post, shareNow) avec la vidéo hébergée chez Metricool (static.metricool.com, URL renvoyée par la publication TikTok) au lieu de raw.githubusercontent.com ; jamais de lien ni de « livriko.com » dans l'épingle.
-- Pinterest : arrêté le 30/11 (Ben y poste lui-même) ; remplacé dans Buffer par un 2e compte TikTok dès qu'il est relié.
+- Pinterest : gardé (décision de Ben le 30/11) ; vidéo toujours prise chez Metricool, jamais de lien livriko.com dans l'épingle ; en cas d'échec, prévenir Ben.
 - Musique : uniquement les 10 vraies musiques de Ben (musiques/) ; musique fabriquée par code interdite depuis le 30/11 (scripts supprimés).
 - Langue : tout s'écrit toujours en français (message final de chaque passage, notifications, journal, commits).
 - Légendes : un titre propre, une légende courte avec de vrais faits, le lien livriko.com (« Lien dans la bio » sur Instagram et Pinterest), exactement 5 hashtags, et 0 à 2 emoji.
