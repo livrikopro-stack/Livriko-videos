@@ -61,7 +61,7 @@
     "03-pop-funk-disco-musinova.mp3 (vidéo 05)",
     "musique générée par code « marimba entraînant en sol majeur, 100 BPM » (scripts/make_music_06.py) (vidéo 06)"
   ],
-  "musiques_note": "depuis le 30/11 : UNIQUEMENT les musiques de Ben dans musiques/ ; 01 à 07 utilisables (confirmé par Ben le 30/11), 08-10 Content ID jamais ; musique fabriquée par code interdite (scripts supprimés). Varier : pas la même musique avant 4 vidéos.",
+  "musiques_note": "depuis le 30/11 : UNIQUEMENT les musiques de Ben dans musiques/ ; les 10 sont utilisables (Content ID des 08-10 accepté par Ben), plus celles qu'il ajoutera ; musique fabriquée par code interdite. Varier : pas la même musique avant 4 vidéos.",
   "dernier_site_marketplace_auteurs": false,
   "video_preparee": {
     "fichier": "videos/05-avent-jour1-planner-2027.mp4",
