@@ -92,7 +92,7 @@
         "tiktok_metricool": "446923335 publié 30/11 00:05 https://www.tiktok.com/@livrikopro/video/7713733525672987906",
         "buffer_instagram": "6b0cad00f3fb62025674a847 publié 30/11 00:06",
         "buffer_x": "6b0cad017409e3e862bc3b25 publié 30/11 00:05",
-        "buffer_pinterest": "6b0cad0129c771e720e5330f ÉCHEC (2 essais) : « this site doesn't allow pins to be saved » alors que le texte ne contient ni lien ni livriko.com (cause probable : domaine livriko.com bloqué par Pinterest, lien du profil ou QR code dans la vidéo)",
+        "buffer_pinterest": "6b0cad0129c771e720e5330f publié 30/11 00:13 https://www.pinterest.com/pin/275775177179555225 (relance avec la source vidéo Metricool static.metricool.com au lieu de raw.githubusercontent.com ; 2 échecs avant)",
         "facebook_kreatoai": "c6a5c31d-b418-4e11-8a2a-449be8ea47b4 publié 30/11 00:05 https://www.facebook.com/1477717012081548/videos/2429430531222344",
         "postsyncer_youtube_threads": "196470 publié 30/11 00:05 https://youtube.com/watch?v=th-R0dqNh5Y et https://www.threads.com/@livriko/post/DgV9_-boNa2"
       },
@@ -102,5 +102,5 @@
   ],
   "controle_connexions_2026-11-29_23h50": "Buffer : aucune nouvelle erreur (seule l'épingle Pinterest du 24/11, déjà connue) ; PostSyncer YouTube et Threads OK ; Kreatoai Facebook relié ; Metricool OK.",
   "publications_en_attente_reconnexion": [],
-  "note_pinterest": "30/11 : Pinterest refuse aussi une épingle SANS lien (vidéo 06) : le blocage vient du domaine livriko.com côté Pinterest, pas du texte. Ne pas relancer en boucle ; à voir avec Ben."
+  "note_pinterest": "30/11 00:13 : RÉSOLU pour la vidéo 06 en remplaçant la source vidéo GitHub par la copie Metricool (static.metricool.com) sur la même épingle (edit_post + shareNow). Règle ajoutée dans instructions/tache-automatique.md (5b, Pinterest)."
 }
