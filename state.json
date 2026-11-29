@@ -1,6 +1,6 @@
 {
   "derniere_publication_tiktok": "2026-11-29T12:28:00+01:00",
-  "videos_publiees": 4,
+  "videos_publiees": 5,
   "prochain_type": "livre_payant",
   "ordre_types": [
     "livre_gratuit",
@@ -54,10 +54,12 @@
   "ouvertures_recentes": [
     "fond bleu étoilé vide (02)",
     "fond bleu étoilé vide (03)",
-    "fond bleu étoilé vide (04, couverture forcée à 7 s)"
+    "fond bleu étoilé vide (04, couverture forcée à 7 s)",
+    "titre « Vends tes PDF sur LIVRIKO » + logo rond + couverture verte du Planner 2027 (06)"
   ],
   "musiques_recentes": [
-    "03-pop-funk-disco-musinova.mp3 (vidéo 05)"
+    "03-pop-funk-disco-musinova.mp3 (vidéo 05)",
+    "musique générée par code « marimba entraînant en sol majeur, 100 BPM » (scripts/make_music_06.py) (vidéo 06)"
   ],
   "musiques_note": "depuis le 28/11 : musiques Pixabay choisies par l'utilisateur dans musiques/ (voir règle MUSIQUE), plus make_music.py",
   "dernier_site_marketplace_auteurs": false,
@@ -75,5 +77,27 @@
     "hashtags_conseilles": "#livriko #calendrierdelavent #planner2027 #cadeau #pdf",
     "note": "demandée par l'utilisateur le 28/11 (URL du produit) ; prévue pour le passage TikTok du 01/12 01:32 = jour 1 de l'Avent ; type livre_payant = suite normale de l'alternance après la vidéo 04"
   },
-  "controle_connexions_2026-11-29": "Buffer 3 canaux connectés, PostSyncer YouTube et Threads OK, Kreatoai Facebook relié ; aucune nouvelle publication en erreur (seule l'ancienne épingle Pinterest du 24/11, déjà connue)."
+  "controle_connexions_2026-11-29": "Buffer 3 canaux connectés, PostSyncer YouTube et Threads OK, Kreatoai Facebook relié ; aucune nouvelle publication en erreur (seule l'ancienne épingle Pinterest du 24/11, déjà connue).",
+  "videos_speciales": [
+    {
+      "fichier": "videos/06-qr-reseaux-fr.mp4",
+      "titre": "Vends tes PDF sur LIVRIKO (QR code RESEAUX, français)",
+      "operation": "7 jours, 7 langues (29/11-05/12/2026), ordre spécial de Ben",
+      "duree_secondes": 30,
+      "script": "scripts/make_video_06.py",
+      "musique": "scripts/make_music_06.py (marimba sol majeur 100 BPM)",
+      "qr": "https://livriko.com/reseaux, correction H, vérifié par cv2.QRCodeDetector sur des images de la vidéo à 18,1 / 21 / 24 / 27,9 s ; QR fixe de 18,0 à 28,0 s",
+      "faits_source": "page vendeur lue dans le dépôt du site (src/components/SellLanding.astro, src/lib/plans.ts, migrations/0025_codes_cadeaux.sql) : la lecture de livriko.com/reseaux par WebFetch a été refusée (permission non accordée à temps)",
+      "publications": {
+        "tiktok_metricool": "446923335 programmé 30/11 00:05",
+        "buffer_instagram": "6b0cad00f3fb62025674a847 30/11 00:05",
+        "buffer_x": "6b0cad017409e3e862bc3b25 30/11 00:05",
+        "buffer_pinterest": "6b0cad0129c771e720e5330f 30/11 00:05",
+        "facebook_kreatoai": "c6a5c31d-b418-4e11-8a2a-449be8ea47b4 30/11 00:05",
+        "postsyncer_youtube_threads": "196470 30/11 00:05"
+      },
+      "note": "publications HORS rythme normal (ordre de Ben : tout de suite partout) ; elles comptent dans les quotas du mois. Les champs derniere_publication_* des rythmes normaux ne sont pas modifiés."
+    }
+  ],
+  "controle_connexions_2026-11-29_23h50": "Buffer : aucune nouvelle erreur (seule l'épingle Pinterest du 24/11, déjà connue) ; PostSyncer YouTube et Threads OK ; Kreatoai Facebook relié ; Metricool OK."
 }

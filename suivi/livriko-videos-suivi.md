@@ -1,6 +1,7 @@
 # Suivi des vidéos LIVRIKO (passages automatiques)
 
 ## Journal des passages (le plus récent en haut, 30 lignes au maximum)
+- 2026-11-29 23:50 | VIDÉO QR FR : vidéo 06 « Vends tes PDF sur LIVRIKO » (30 s, QR livriko.com/reseaux vérifié par décodage) | TikTok, Buffer Instagram/X/Pinterest, Facebook, PostSyncer YouTube/Threads : tous programmés le 30/11 à 00:05 ; aucun sauté ; musique : marimba en sol majeur générée par code (make_music_06.py) | OK
 - 2026-11-29 12:20 | Vidéo 04 « Guide du dépôt gratuit LIVRIKO » (40 s) | TikTok 29/11 12:28 ; Buffer Instagram, X, Pinterest 30/11 02:38 ; PostSyncer YouTube et Threads 29/11 13:50 ; Facebook non dû (prochaine échéance 02/12 14:40) | OK
 
 ## Règles en bref
