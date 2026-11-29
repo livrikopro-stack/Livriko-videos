@@ -1,6 +1,6 @@
 {
-  "derniere_publication_tiktok": "2026-11-27T23:13:00+01:00",
-  "videos_publiees": 3,
+  "derniere_publication_tiktok": "2026-11-29T12:28:00+01:00",
+  "videos_publiees": 4,
   "prochain_type": "livre_payant",
   "ordre_types": [
     "livre_gratuit",
@@ -8,33 +8,18 @@
     "site_marketplace"
   ],
   "intervalle_heures": 37.2,
-  "script_actuel": "scripts/make_video_02.py",
+  "script_actuel": "scripts/make_video_04.py",
   "cadrage_valide": "zone sûre x 150-930, y 260-1440 (validé par l'utilisateur le 2026-11-24)",
   "duree_min_max_secondes": [
     10,
     30
   ],
-  "derniere_duree_secondes": 45,
-  "derniere_video": "videos/03-guide-livriko.mp4",
-  "derniere_publication_postsyncer": "2026-11-28T00:38:00+01:00",
-  "derniere_publication_buffer": "2026-11-28T00:14:00+01:00",
+  "derniere_duree_secondes": 40,
+  "derniere_video": "videos/04-guide-depot-gratuit.mp4",
+  "derniere_publication_postsyncer": "2026-11-29T13:50:00+01:00",
+  "derniere_publication_buffer": "2026-11-30T02:38:00+01:00",
   "derniere_publication_facebook": "2026-11-28T17:40:00+01:00",
-  "file_videos_preparees": [
-    {
-      "fichier": "videos/05-avent-jour1-planner-2027.mp4",
-      "titre": "Planner 2027 à imprimer : idée cadeau",
-      "duree_secondes": 20,
-      "type": "livre_payant",
-      "script": "scripts/make_video_05.py",
-      "musique": "musiques/03-pop-funk-disco-musinova.mp3",
-      "couverture_ms": 0,
-      "ouverture": "grande couverture verte et or du Planner 2027 + titre en gros",
-      "lien": "https://livriko.com/famille/planner-2027-a-imprimer",
-      "legende": "Planner 2027 à imprimer, case n°1 de notre calendrier de l'Avent. 80 pages en PDF A4 : objectifs, 12 mois, 52 semaines datées, budget et habitudes. 7,90 €, téléchargement immédiat, disponible en 7 langues. Tu l'imprimes pour janvier ? Lien : https://livriko.com/famille/planner-2027-a-imprimer",
-      "hashtags_conseilles": "#livriko #calendrierdelavent #planner2027 #cadeau #pdf",
-      "note": "demandée par l'utilisateur le 28/11 (URL du produit) ; prévue pour le passage TikTok du 01/12 01:32 = jour 1 de l'Avent ; type livre_payant = suite normale de l'alternance après la vidéo 04"
-    }
-  ],
+  "file_videos_preparees": [],
   "videos_preparees_publiees": [
     {
       "fichier": "videos/03-guide-livriko.mp4",
@@ -47,20 +32,25 @@
       "reseaux_restants": [],
       "publiee_tiktok": "2026-11-27T23:13:00+01:00",
       "note_publication": "Publiée au passage du 27/11 : TikTok 23:13, Buffer (Instagram, X, Pinterest) 28/11 00:14, PostSyncer YouTube 28/11 00:38 (Threads ignoré : compte à reconnecter), Facebook 28/11 17:40"
+    },
+    {
+      "fichier": "videos/04-guide-depot-gratuit.mp4",
+      "titre": "Guide du dépôt gratuit LIVRIKO",
+      "duree_secondes": 40,
+      "type": "livre_gratuit",
+      "script": "scripts/make_video_04.py",
+      "legende": "Déposez un livre gratuit sur LIVRIKO, pas à pas : le Guide du dépôt gratuit (13 pages, PDF gratuit) explique l'inscription gratuite, l'espace vendeur ouvert sans candidature, le choix « Livre gratuit » et la mise en ligne immédiate. Lien : https://livriko.com/business/guide-du-depot-gratuit-livriko",
+      "note": "préparée le 27/11 à la demande de l'utilisateur ; 30 à 40 s autorisées pour cette vidéo (« 30 secondes ou 40 pas plus ») ; nom LIVRIKO accepté sur la couverture (guide du site)",
+      "couverture_ms": 7000,
+      "note_couverture": "la vidéo 04 commence sur un fond bleu vide : utiliser la couverture à 7 s (couverture du guide bien visible) sur tous les réseaux",
+      "publiee_tiktok": "2026-11-29T12:28:00+01:00",
+      "reseaux_restants": [
+        "facebook"
+      ],
+      "note_publication": "Publiée au passage du 29/11 : TikTok 12:28 (Metricool 446307976, couverture 7 s), Buffer Instagram/X/Pinterest programmés le 30/11 à 02:38, PostSyncer YouTube + Threads (post 195853) le 29/11 à 13:50 ; Facebook au prochain créneau (échéance 02/12 14:40)."
     }
   ],
-  "video_preparee": {
-    "fichier": "videos/04-guide-depot-gratuit.mp4",
-    "titre": "Guide du dépôt gratuit LIVRIKO",
-    "duree_secondes": 40,
-    "type": "livre_gratuit",
-    "script": "scripts/make_video_04.py",
-    "legende": "Déposez un livre gratuit sur LIVRIKO, pas à pas : le Guide du dépôt gratuit (13 pages, PDF gratuit) explique l'inscription gratuite, l'espace vendeur ouvert sans candidature, le choix « Livre gratuit » et la mise en ligne immédiate. Lien : https://livriko.com/business/guide-du-depot-gratuit-livriko",
-    "note": "préparée le 27/11 à la demande de l'utilisateur ; 30 à 40 s autorisées pour cette vidéo (« 30 secondes ou 40 pas plus ») ; nom LIVRIKO accepté sur la couverture (guide du site)",
-    "couverture_ms": 7000,
-    "note_couverture": "la vidéo 04 commence sur un fond bleu vide : utiliser la couverture à 7 s (couverture du guide bien visible) sur tous les réseaux"
-  },
-  "note_threads": "27/11 : compte Threads livriko (PostSyncer 8387) à reconnecter (jeton invalidé), ignoré pour la vidéo 03",
+  "note_threads": "29/11 : compte Threads livriko (PostSyncer 8387) reconnecté, inclus dans la publication de la vidéo 04",
   "ouvertures_recentes": [
     "fond bleu étoilé vide (02)",
     "fond bleu étoilé vide (03)",
@@ -70,5 +60,20 @@
     "03-pop-funk-disco-musinova.mp3 (vidéo 05)"
   ],
   "musiques_note": "depuis le 28/11 : musiques Pixabay choisies par l'utilisateur dans musiques/ (voir règle MUSIQUE), plus make_music.py",
-  "dernier_site_marketplace_auteurs": false
+  "dernier_site_marketplace_auteurs": false,
+  "video_preparee": {
+    "fichier": "videos/05-avent-jour1-planner-2027.mp4",
+    "titre": "Planner 2027 à imprimer : idée cadeau",
+    "duree_secondes": 20,
+    "type": "livre_payant",
+    "script": "scripts/make_video_05.py",
+    "musique": "musiques/03-pop-funk-disco-musinova.mp3",
+    "couverture_ms": 0,
+    "ouverture": "grande couverture verte et or du Planner 2027 + titre en gros",
+    "lien": "https://livriko.com/famille/planner-2027-a-imprimer",
+    "legende": "Planner 2027 à imprimer, case n°1 de notre calendrier de l'Avent. 80 pages en PDF A4 : objectifs, 12 mois, 52 semaines datées, budget et habitudes. 7,90 €, téléchargement immédiat, disponible en 7 langues. Tu l'imprimes pour janvier ? Lien : https://livriko.com/famille/planner-2027-a-imprimer",
+    "hashtags_conseilles": "#livriko #calendrierdelavent #planner2027 #cadeau #pdf",
+    "note": "demandée par l'utilisateur le 28/11 (URL du produit) ; prévue pour le passage TikTok du 01/12 01:32 = jour 1 de l'Avent ; type livre_payant = suite normale de l'alternance après la vidéo 04"
+  },
+  "controle_connexions_2026-11-29": "Buffer 3 canaux connectés, PostSyncer YouTube et Threads OK, Kreatoai Facebook relié ; aucune nouvelle publication en erreur (seule l'ancienne épingle Pinterest du 24/11, déjà connue)."
 }
