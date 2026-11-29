@@ -1,6 +1,7 @@
 # Suivi des vidéos LIVRIKO (passages automatiques)
 
 ## Journal des passages (le plus récent en haut, 30 lignes au maximum)
+- 2026-11-30 00:13 | VIDÉO QR FR (2e déclenchement, doublon) : vidéo 06 déjà publiée à 00:05 par le passage précédent (commits 76ede07 à cca50a4) | Aucune nouvelle publication, pour ne pas publier deux fois et ne pas consommer les quotas ; Pinterest reste en ÉCHEC (non relancé) ; musique : aucune nouvelle (vidéo 06 inchangée) | DOUBLON IGNORÉ
 - 2026-11-29 23:50 | VIDÉO QR FR : vidéo 06 « Vends tes PDF sur LIVRIKO » (30 s, QR livriko.com/reseaux vérifié par décodage) | Publiée le 30/11 à 00:05 sur TikTok, Instagram, X, Facebook, YouTube Shorts, Threads ; Pinterest en ÉCHEC (« this site doesn't allow pins », 2 essais, sans lien dans le texte) ; musique : marimba en sol majeur générée par code (make_music_06.py) | PROBLÈME Pinterest
 - 2026-11-29 12:20 | Vidéo 04 « Guide du dépôt gratuit LIVRIKO » (40 s) | TikTok 29/11 12:28 ; Buffer Instagram, X, Pinterest 30/11 02:38 ; PostSyncer YouTube et Threads 29/11 13:50 ; Facebook non dû (prochaine échéance 02/12 14:40) | OK
 

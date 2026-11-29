@@ -96,7 +96,8 @@
         "facebook_kreatoai": "c6a5c31d-b418-4e11-8a2a-449be8ea47b4 publié 30/11 00:05 https://www.facebook.com/1477717012081548/videos/2429430531222344",
         "postsyncer_youtube_threads": "196470 publié 30/11 00:05 https://youtube.com/watch?v=th-R0dqNh5Y et https://www.threads.com/@livriko/post/DgV9_-boNa2"
       },
-      "note": "publications HORS rythme normal (ordre de Ben : tout de suite partout) ; elles comptent dans les quotas du mois. Les champs derniere_publication_* des rythmes normaux ne sont pas modifiés."
+      "note": "publications HORS rythme normal (ordre de Ben : tout de suite partout) ; elles comptent dans les quotas du mois. Les champs derniere_publication_* des rythmes normaux ne sont pas modifiés.",
+      "note_doublon": "2e déclenchement de l'ordre « VIDÉO QR FR » le 30/11 à 00:13 (Paris), 8 min après la publication : rien republié, pour éviter les doublons et préserver les quotas."
     }
   ],
   "controle_connexions_2026-11-29_23h50": "Buffer : aucune nouvelle erreur (seule l'épingle Pinterest du 24/11, déjà connue) ; PostSyncer YouTube et Threads OK ; Kreatoai Facebook relié ; Metricool OK.",
