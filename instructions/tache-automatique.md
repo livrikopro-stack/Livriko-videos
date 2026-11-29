@@ -1,5 +1,7 @@
 # Consignes de la tâche automatique LIVRIKO (version du 27/11/2026)
 
+PINTEREST ARRÊTÉ (décision de Ben le 30/11/2026) : ne publie PLUS rien sur Pinterest, ni avec Buffer ni avec un autre outil ; Ben y poste lui-même. Il remplace le canal Pinterest de Buffer par un DEUXIÈME COMPTE TIKTOK. À chaque passage, fais Buffer list_channels : s'il y a un canal service « tiktok », publie-lui la même vidéo et la même légende que le canal Instagram de Buffer (même rythme Buffer, mêmes quotas), avec assets [{video:{url}}] et metadata {tiktok:{title: titre propre}} ; s'il y a encore un canal Pinterest, ignore-le. Partout où ce fichier parle de Pinterest, considère que c'est ce deuxième TikTok.
+
 LANGUE (consigne de l'utilisateur le 30/11/2026) : TOUT s'écrit TOUJOURS en français, sans exception : le message final de chaque passage (réponse dans la session, SendUserMessage), les notifications, le journal, state.json et les messages de commit. Jamais d'anglais, même pour une vidéo dans une autre langue (seules la vidéo et la légende de l'opération « 7 jours, 7 langues » sont dans la langue du jour).
 
 Ce fichier contient les consignes complètes de chaque passage. Les passages sont programmés à l'avance par l'utilisateur jusqu'au 30/12/2026 (voir PASSAGES PROGRAMMÉS en fin de fichier).
