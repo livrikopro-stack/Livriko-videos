@@ -55,11 +55,13 @@
     "fond bleu étoilé vide (02)",
     "fond bleu étoilé vide (03)",
     "fond bleu étoilé vide (04, couverture forcée à 7 s)",
-    "titre « Vends tes PDF sur LIVRIKO » + logo rond + couverture verte du Planner 2027 (06)"
+    "titre « Vends tes PDF sur LIVRIKO » + logo rond + couverture verte du Planner 2027 (06)",
+    "bandeau doré + éventail de 3 couvertures anglaises (08)"
   ],
   "musiques_recentes": [
     "03-pop-funk-disco-musinova.mp3 (vidéo 05)",
-    "musique générée par code « marimba entraînant en sol majeur, 100 BPM » (scripts/make_music_06.py) (vidéo 06)"
+    "musique générée par code « marimba entraînant en sol majeur, 100 BPM » (scripts/make_music_06.py) (vidéo 06)",
+    "05-synthwave-annees-80-universfield.mp3 (vidéo 08 QR EN)"
   ],
   "musiques_note": "depuis le 30/11 : UNIQUEMENT les musiques de Ben dans musiques/ ; les 10 sont utilisables (Content ID des 08-10 accepté par Ben), plus celles qu'il ajoutera ; musique fabriquée par code interdite. Varier : pas la même musique avant 4 vidéos.",
   "dernier_site_marketplace_auteurs": false,
@@ -98,6 +100,26 @@
       },
       "note": "publications HORS rythme normal (ordre de Ben : tout de suite partout) ; elles comptent dans les quotas du mois. Les champs derniere_publication_* des rythmes normaux ne sont pas modifiés.",
       "note_doublon": "2e déclenchement de l'ordre « VIDÉO QR FR » le 30/11 à 00:13 (Paris), 8 min après la publication : rien republié, pour éviter les doublons et préserver les quotas."
+    },
+    {
+      "fichier": "videos/08-qr-reseaux-en.mp4",
+      "titre": "Sell your PDFs on LIVRIKO (QR code RESEAUX, anglais)",
+      "operation": "7 jours, 7 langues (29/11-05/12/2026), ordre spécial de Ben",
+      "duree_secondes": 30,
+      "script": "scripts/make_video_08.py",
+      "musique": "musiques/05-synthwave-annees-80-universfield.mp3 (la consigne de passage demandait une musique générée par code ; remplacée par une vraie musique de Ben, car la musique fabriquée par code est interdite depuis le 30/11)",
+      "ouverture": "bandeau doré « Sell your PDFs on LIVRIKO » + éventail de 3 couvertures anglaises (kit boutique, vacances en famille, Planner 2027)",
+      "qr": "https://livriko.com/en/reseaux, correction H, vérifié par cv2.QRCodeDetector à 18,1 / 21 / 24 / 27,9 s ; QR fixe de 18,0 à 28,0 s",
+      "faits_source": "lecture de livriko.com/en/reseaux par WebFetch refusée (permission non accordée à temps) ; textes anglais repris du dépôt du site en lecture seule (src/components/SellLanding.astro locale en, migrations/0025_codes_cadeaux.sql, src/pages/en/[category].astro → codeLanding)",
+      "publications": {
+        "tiktok_metricool": "448569263 publié 30/11 23:58 (id TikTok 7714102119468550166)",
+        "buffer_instagram": "6b0dfe3072c127ea56f8a54d publié 30/11 23:53",
+        "buffer_x": "6b0dfe3b56eae3eece49612b publié 30/11 23:52",
+        "buffer_pinterest": "6b0dfe4156eae3eece4963cc publié 30/11 23:56 https://www.pinterest.com/pin/275775177179570627 (vidéo Metricool, sans lien)",
+        "facebook_kreatoai": "338c2295-b5f3-4a6a-af60-d30edc720148 publié 30/11 23:53 https://www.facebook.com/1477717012081548/videos/1806690797233136",
+        "postsyncer_youtube_threads": "198718 publié 30/11 23:53 https://youtube.com/watch?v=g0hICvomNJI et https://www.threads.com/@livriko/post/DgYhbM-zjTT"
+      },
+      "note": "publications HORS rythme normal (ordre de Ben : tout de suite partout) ; elles comptent dans les quotas du mois. Les champs derniere_publication_* des rythmes normaux ne sont pas modifiés."
     }
   ],
   "controle_connexions_2026-11-29_23h50": "Buffer : aucune nouvelle erreur (seule l'épingle Pinterest du 24/11, déjà connue) ; PostSyncer YouTube et Threads OK ; Kreatoai Facebook relié ; Metricool OK.",
