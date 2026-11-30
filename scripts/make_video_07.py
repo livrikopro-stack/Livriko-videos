@@ -172,7 +172,7 @@ e = [(logo_rond, None, 330, 0, "none"),
      (text_img("le 1er décembre", F(BOLD, 80), OR, stroke=2), None, 670, 0, "none"),
      (sucre_orge(600, 30), None, 850, 0, "none"),
      (logo_txt(120), None, 940, 0, "none"),
-     (pill("livriko.com", F(BOLD, 60), bg=OR, fg=NUIT, px=56, py=22), None, 1140, 0, "none")]
+     (pill("livriko.com/avent", F(BOLD, 60), bg=OR, fg=NUIT, px=56, py=22), None, 1140, 0, "none")]
 plans.append((25, 28, e, True))
 
 plans = [(a, b, [(fit(im), x, y, st, k) for (im, x, y, st, k) in els], g) for (a, b, els, g) in plans]
