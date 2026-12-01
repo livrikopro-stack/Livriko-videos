@@ -52,17 +52,18 @@
   ],
   "note_threads": "29/11 : compte Threads livriko (PostSyncer 8387) reconnecté, inclus dans la publication de la vidéo 04",
   "ouvertures_recentes": [
-    "fond bleu étoilé vide (03)",
     "fond bleu étoilé vide (04, couverture forcée à 7 s)",
     "titre « Vends tes PDF sur LIVRIKO » + logo rond + couverture verte du Planner 2027 (06)",
     "bandeau doré + éventail de 3 couvertures anglaises (08)",
-    "fond rouge de Noël + guirlande + couverture rouge « Les 24 lettres du Père Noël » (09)"
+    "fond rouge de Noël + guirlande + couverture rouge « Les 24 lettres du Père Noël » (09)",
+    "fond doré + bandeau « Vende tus PDF en LIVRIKO » + mosaïque de 6 couvertures espagnoles (10)"
   ],
   "musiques_recentes": [
     "03-pop-funk-disco-musinova.mp3 (vidéo 05)",
     "musique générée par code « marimba entraînant en sol majeur, 100 BPM » (scripts/make_music_06.py) (vidéo 06)",
     "05-synthwave-annees-80-universfield.mp3 (vidéo 08 QR EN)",
-    "07-jour-de-fete-universfield.mp3 (vidéo 09 Avent jour 1)"
+    "07-jour-de-fete-universfield.mp3 (vidéo 09 Avent jour 1)",
+    "16-future-bass-miromaxmusic.mp3 (vidéo 10 QR ES)"
   ],
   "musiques_note": "depuis le 30/11 : UNIQUEMENT les musiques de Ben dans musiques/ ; les 10 sont utilisables (Content ID des 08-10 accepté par Ben), plus celles qu'il ajoutera ; musique fabriquée par code interdite. Varier : pas la même musique avant 4 vidéos.",
   "dernier_site_marketplace_auteurs": false,
@@ -139,6 +140,26 @@
         "postsyncer_youtube_threads": "199013 publié 01/12 02:37 https://youtube.com/watch?v=kVbEGdS61h8 et https://www.threads.com/@livriko/post/DgY0OzgCy5j"
       },
       "note": "HORS rythme normal (ordre de Ben), compte dans les quotas de décembre ; rien d'autre n'a été modifié ni annulé."
+    },
+    {
+      "fichier": "videos/10-qr-reseaux-es.mp4",
+      "titre": "Vende tus PDF en LIVRIKO (QR code RESEAUX, espagnol)",
+      "operation": "7 jours, 7 langues (29/11-05/12/2026), ordre spécial de Ben",
+      "duree_secondes": 30,
+      "script": "scripts/make_video_10.py",
+      "musique": "musiques/16-future-bass-miromaxmusic.mp3 (la consigne de passage demandait une musique générée par code ; remplacée par une vraie musique de Ben, la musique fabriquée par code étant interdite depuis le 30/11)",
+      "ouverture": "fond doré plein + bandeau bleu nuit « Vende tus PDF en LIVRIKO » + mosaïque de 6 couvertures espagnoles",
+      "qr": "https://livriko.com/es/reseaux, correction H, vérifié par cv2.QRCodeDetector à 18,1 / 21 / 24 / 27,9 s ; QR fixe de 18,0 à 28,0 s",
+      "faits_source": "page livriko.com/es/reseaux lue par WebFetch (page vendeur, canonique /es/vender) + src/components/SellLanding.astro (locale es) en lecture seule ; la page affiche « Solo quedan 99 plazas » : non repris, la vidéo dit « Solo 100 plazas » (capacité du code)",
+      "publications": {
+        "tiktok_metricool": "450201759 publié 01/12 23:53 https://www.tiktok.com/@livrikopro/video/7714472549542808835",
+        "buffer_instagram": "6b0f4e85667b9591eceaab11 publié 01/12 23:48 https://www.instagram.com/reel/DgbFlV-h4lR/",
+        "buffer_x": "6b0f4e90a547c92df81c5f8c publié 01/12 23:47",
+        "buffer_pinterest": "6b0f4ea14d8d8b8a7340cdf3 publié 01/12 23:51 https://www.pinterest.com/pin/275775177179587206 (vidéo Metricool, sans lien)",
+        "facebook_kreatoai": "815ebdbc-ade9-499f-90a8-f6b10b8c3135 publié 01/12 23:48 https://www.facebook.com/1477717012081548/videos/1185826867437901",
+        "postsyncer_youtube_threads": "201577 publié 01/12 23:48 https://youtube.com/watch?v=-8yfVzV-sD4 et https://www.threads.com/@livriko/post/DgbFn8uh1eL"
+      },
+      "note": "HORS rythme normal (ordre de Ben : tout de suite partout) ; compte dans les quotas de décembre. Les champs derniere_publication_* des rythmes normaux ne sont pas modifiés."
     }
   ],
   "controle_connexions_2026-11-29_23h50": "Buffer : aucune nouvelle erreur (seule l'épingle Pinterest du 24/11, déjà connue) ; PostSyncer YouTube et Threads OK ; Kreatoai Facebook relié ; Metricool OK.",
